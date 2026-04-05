@@ -1,0 +1,5 @@
+{
+  "name": "Smart QR Scanner Pro",
+  "description": "A modern, AI-powered QR and Barcode scanner with real-time detection, history tracking, and smart categorization.",
+  "requestFramePermissions": ["camera"]
+}

@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paytm-blue: #00B9F1;
+  --color-paytm-dark: #002E6E;
+  --color-paytm-light: #F5F7F7;
+  --color-paytm-accent: #00B9F1;
+}
+
+@layer base {
+  :root {
+    --primary: #00B9F1;
+    --primary-dark: #002E6E;
+    --background: #F5F7F7;
+  }
+
+  .dark {
+    --primary: #00B9F1;
+    --primary-dark: #002E6E;
+    --background: #0F172A;
+  }
+}
